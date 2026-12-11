@@ -8,5 +8,6 @@ Use:
   XOR:
     ./xor.exe text.txt password
   RC5:
-    Regular: ./program.exe e/d decrypted_text.txt encrypted_text.txt password
+    Encrypt: ./program.exe e decrypted_text.txt encrypted_text.txt password
+    Decrypt: ./program.exe d encrypted_text.txt decrypted_text.txt password
     Test Vectors: ./test_vectors.exe
